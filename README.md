@@ -1,6 +1,6 @@
-# Alien Shooter 🚀
+# Alien Shooter Game 🚀
 
-A bare-metal embedded C and ARM Assembly game developed for the Xilinx Zynq-7000 SoC. This project drives a DM163 LED matrix directly via memory-mapped registers and utilizes hardware timer interrupts for game logic and screen refreshing. 
+A simple shooting game developed in bare-metal embedded C and ARM Assembly language. This project drives a DM163 LED matrix directly via memory-mapped registers and utilizes hardware timer interrupts for game logic and screen refreshing. 
 
 <img width="2030" height="1110" alt="image" src="https://github.com/user-attachments/assets/84c57d7a-e042-4a0b-a3e4-f9d542c9b27f" />
 
