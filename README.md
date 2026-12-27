@@ -3,10 +3,9 @@
 A bare-metal embedded C and ARM Assembly game developed for the Xilinx Zynq-7000 SoC. This project drives a DM163 LED matrix directly via memory-mapped registers and utilizes hardware timer interrupts for game logic and screen refreshing. 
 
 <img width="2030" height="1110" alt="image" src="https://github.com/user-attachments/assets/84c57d7a-e042-4a0b-a3e4-f9d542c9b27f" />
-## Demo Video
 
-[![Watch the demo](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
-Made in a group of two for a course.
+▶ Watch the project demo on YouTube (https://youtu.be/IEb3I-tzotU?si=_wbdzuuPf_IYU6oX)
+
 
 ## Features ✨
 * **Bare-Metal C & Assembly:** No operating system. Direct register manipulation and custom ARM assembly (`blinker.S`) for onboard LED control.
@@ -46,3 +45,5 @@ Made in a group of two for a course.
 * **BTN1:** Move Left
 * **BTN2:** Fire
 * **SW0:** Reset Game
+
+Made in a group of two for a course.
